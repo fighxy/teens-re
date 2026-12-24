@@ -1,0 +1,10 @@
+# Не загружаем оригинальные бинарники и IPA
+*.ipa
+*.app/
+*.framework/
+Payload/
+*.dmg
+*.zip
+.DS_Store
+DerivedData/
+*.xcarchive/
